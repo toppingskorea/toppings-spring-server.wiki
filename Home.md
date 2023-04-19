@@ -10,11 +10,11 @@ Toppings의 비전은 모든 외국인이 어느 나라를 가든 toppings를 �
 ## DB ERD
 
 ## PR
-- develop 브랜치를 기준으로 feat/#이슈번호 의 브랜치명으로 생성 후 작업을 진행합니다.
+- `develop` 브랜치를 기준으로 `feat/#이슈번호` 의 브랜치명으로 생성 후 작업을 진행합니다.
 - PR 성격에 맞는 라벨을 달고 생성합니다.
 - 모든 PR은 반드시 지정한 리뷰어에게 코드리뷰를 받아야만 합니다.
-- 리뷰어 중 1명 이상의 Approve 를 받아야 Merge pull request 를 할 수 있습니다.
-- PR 생성 및 Commit을 할 때 Github Action CI가 자동으로 실행되며 테스트가 모두 통과되고 기준 커버리지를 달성해야 Merge pull request가 가능합니다.
+- 리뷰어 중 1명 이상의 `Approve` 를 받아야 `Merge pull request` 를 할 수 있습니다.
+- PR 생성 및 `Commit`을 할 때 Github Action CI가 자동으로 실행되며 테스트가 모두 통과되고 기준 커버리지를 달성해야 `Merge pull request`가 가능합니다.
 
 
 ## Issue
