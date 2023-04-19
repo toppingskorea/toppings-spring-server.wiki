@@ -18,6 +18,7 @@
 - 리뷰어 중 1명 이상의 `Approve` 를 받아야 `Merge pull request` 를 할 수 있습니다.
 - `PR` 생성 및 `Commit`을 할 때 Github Action CI가 자동으로 실행되며 테스트가 모두 통과되고 기준 커버리지를 달성해야 <br> `Merge pull request`가 가능합니다.
 
+## Convention
 
 ## Issue
 - 작업 진행 전 관련 내용에 대한 `Issue`를 생성하고, 해당 작업에 대해 기술한 후 작업을 진행합니다.
