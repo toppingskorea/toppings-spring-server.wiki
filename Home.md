@@ -5,6 +5,8 @@ Toppings의 비전은 모든 외국인이 어느 나라를 가든 toppings를 �
 
 ## UseCase
 
+[UseCase 바로가기](https://github.com/toppingskorea/toppings-spring-server/wiki/UseCase)
+
 ## DB ERD
 
 ## PR
