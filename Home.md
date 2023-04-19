@@ -26,4 +26,15 @@ Toppings의 비전은 모든 외국인이 어느 나라를 가든 toppings를 �
 
 ## Used
 
+- Java
+- Spring Boot 
+- Spring Data JPA / QueryDsl
+- Spring Security / JWT / OAuth2
+- Github Actions
+- JUnit5
+- Docker
+- AWS
+
+...
+
 ## Link
