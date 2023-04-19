@@ -9,6 +9,8 @@ Toppings의 비전은 모든 외국인이 어느 나라를 가든 toppings를 �
 
 ## DB ERD
 
+[DB ERD 바로가기](https://github.com/toppingskorea/toppings-spring-server/wiki/DB-ERD)
+
 ## PR
 - `develop` 브랜치를 기준으로 `feat/#이슈번호` 의 브랜치명으로 생성 후 작업을 진행합니다.
 - PR 성격에 맞는 라벨을 달고 생성합니다.
