@@ -20,6 +20,8 @@
 
 ## Convention
 
+[Convention 바로가기](https://github.com/toppingskorea/toppings-spring-server/wiki/Convention)
+
 ## Issue
 - 작업 진행 전 관련 내용에 대한 `Issue`를 생성하고, 해당 작업에 대해 기술한 후 작업을 진행합니다.
 
