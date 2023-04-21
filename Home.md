@@ -29,9 +29,13 @@
     <td><img src="https://oopy.lazyrockets.com/api/v2/notion/image?src=https%3A%2F%2Fs3-us-west-2.amazonaws.com%2Fsecure.notion-static.com%2F72ed675a-8f36-4783-81d1-030165bb15c7%2Ficon-querydsl.png&blockId=cac4d554-8846-4a57-a113-a9160f63ff78" width="15px" alt="_icon"/>&nbsp;&nbsp;QueryDsl</td>
   </tr>
     <tr>
-    <td align=center><b>Database</b></td>
+    <td rowspan=2 align=center><b>Database</b></td>
 	<td><img src="https://user-images.githubusercontent.com/112257466/209078356-d9120e3d-9498-4ee4-a38d-139a263910f4.png" width="15px" alt="_icon"/>&nbsp;&nbsp;MySQL</td>
   </tr>
+  <tr>
+    <td><img src="https://user-images.githubusercontent.com/77544214/233575040-896e521c-0529-4432-a398-ad1a3e3f58c0.svg" width="15px" alt="_icon"/>&nbsp;&nbsp;Redis</td>
+  </tr>
+
   <tr>
   	<td rowspan=3 align=center><b>Security</b></td>
     <td><img src="https://img1.daumcdn.net/thumb/R800x0/?scode=mtistory2&fname=https%3A%2F%2Fblog.kakaocdn.net%2Fdn%2FNlhH7%2Fbtrmfi74Bkr%2FkbXesWwORBSYFm1xurKzB0%2Fimg.png" width="15px" alt="_icon"/>&nbsp;&nbsp;Spring Security</td>
