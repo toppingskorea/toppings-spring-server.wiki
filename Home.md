@@ -12,7 +12,7 @@
 <!-- Programming Language -->
   <tr>
     <td align=center><b>Language</b></td>
-    <td><img src="https://cdn-icons-png.flaticon.com/512/226/226777.png" width="15px" alt="_icon"/>&nbsp&nbsp;Java</td>
+    <td><img src="https://cdn-icons-png.flaticon.com/512/226/226777.png" width="15px" alt="_icon"/>&nbsp;&nbsp;Java</td>
   </tr>
 <!-- Web Development -->
   <tr>
