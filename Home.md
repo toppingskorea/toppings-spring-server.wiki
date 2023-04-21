@@ -12,7 +12,7 @@
 <!-- Programming Language -->
   <tr>
     <td align=center><b>Language</b></td>
-    <td><img src="https://cdn-icons-png.flaticon.com/512/226/226777.png" width="15px" alt="_icon"/>Java</td>
+    <td><img src="https://cdn-icons-png.flaticon.com/512/226/226777.png" width="15px" alt="_icon"/>&nbsp&nbsp;Java</td>
   </tr>
 <!-- Web Development -->
   <tr>
@@ -66,13 +66,13 @@
 <br>
 
 ##  Development Guidelines
+- `PR` 생성 시 성격에 맞는 라벨을 달고 생성
 - 개발 진행 전, 개발 예정 내용에 대한 `Issue`를 생성하고, 작업 내용에 대해 기술
 - `develop` 브랜치를 기준으로 `feat/#이슈번호` 의 브랜치명으로 생성 후 작업을 진행
-- `PR` 생성 시 성격에 맞는 라벨을 달고 생성합니다.
-- 모든 `PR`은 반드시 지정한 리뷰어에게 코드리뷰를 받아야만 합니다.
-- `PR` 은 1개 이상의 리뷰에서 `Approve` 를 받아야 `Merge pull request` 를 할 수 있습니다.
-- `PR` 생성 및 `Commit`을 할 때 Github Action CI가 자동으로 실행되며<br>테스트가 모두 통과되고 기준 커버리지를 달성해야  `Merge pull request`가 가능합니다.
-- 모든 `PR` 및 `Commit` 은 [토핑즈 컨벤션](https://github.com/toppingskorea/toppings-spring-server/wiki/Convention)을 준수해야 합니다.
+- 모든 `PR` 및 `Commit` 은 [토핑즈 컨벤션](https://github.com/toppingskorea/toppings-spring-server/wiki/Convention) 준수
+- 모든 `PR`은 반드시 지정한 리뷰어에게 코드리뷰를 1개 이상의 리뷰에서 `Approve` 이후 진행
+- `PR` 생성시 Github Action CI가 자동으로 실행되며,<br>테스트가 모두 통과되고 기준 커버리지를 달성해야  `Merge pull request` 가능
+
 
 <br>
 <br>
@@ -80,9 +80,6 @@
 ## Technical Documentation
 
 - [UseCase](https://github.com/toppingskorea/toppings-spring-server/wiki/UseCase)
-
 - [Database ERD](https://github.com/toppingskorea/toppings-spring-server/wiki/DB-ERD)
-
 - API Docs : 추가 예정
-
 - Link : 추가 예정
