@@ -14,7 +14,7 @@
 
 - 음식점을 등록/수정/삭제/조회할 수 있다.
 - 음식점 조회 시 별점과 리뷰 갯수 정보도 함께 필요하다.
-- 음식점의 이름, 카테고리, 주소, 좌표, 사진 정보를 등록한다. (전부 필수)
+- 음식점의 이름, 카테고리, 주소, 좌표, 고유값을 등록한다. (전부 필수)
 - 음식점을 검색/필터링할 수 있다.
   - Reviewer's Characteristic과 Food Category 두가지로 필터링할 수 있다.
   - Reviewer's Characteristic는 Eating Habit과 Nationality 두가지로 구분된다.
